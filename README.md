@@ -1,7 +1,38 @@
-### Hello, Friend. 👋 
-I'm Herman. A Computer Science alumnus from the Philippines. Experienced in web app and software development for more than a decade. Currently based in Åland Islands, Finland. Currently a Platform Engineer in Finland. My main tech stack is Java and Spring Boot but I also dabble with HTML, CSS, JavaScript/TypeScript, NodeJS and Python.
+# Hi, I'm Herman 👋
 
-### Technology Exposure 🧑🏽‍💻
+Platform Engineer | DevOps Engineer | Former Software Engineer & Web Application Developer
+
+I build and operate internal developer platforms that reduce cognitive load on product teams. Started my career writing enterprise Java — now I write the pipelines, clusters and golden paths other engineers deploy through.
+
+## 🔧 What I Do
+
+- 🏗️ **Platform Engineering** — Internal Developer Platforms, service catalogs, self-service provisioning
+- ☸️ **Kubernetes & Containers** — Docker, Helm, Docker Compose, Kubernetes
+- 📜 **Infrastructure as Code** — Terraform, AWS CDK
+- 🔁 **CI/CD & GitOps** — GitHub Actions, Jenkins → modern pipeline migrations
+- 📊 **Observability** — Prometheus, Grafana, OpenTelemetry, Splunk
+- 💻 **Software Engineering** — JavaEE, Spring Boot, Groovy, Python and Bashfor platform tooling
+
+## 🛠️ Tech Stack
+
+| Layer            | Tools                             |
+|------------------|-----------------------------------|
+| Cloud            | AWS (EKS, IAM, VPC, S3, Route 53) |
+| IaC              | Terraform, Helm, AWS CDK          |
+| GitOps           | N/A                               |
+| Containers       | Docker                            |
+| CI/CD            | GitHub Actions, Jenkins           |
+| Observability    | Prometheus, Grafana, Splunk       |
+| Languages        | Java, Python, Bash, Groovy        |
+
+## 🚀 What I'm Working On
+
+- Maintaining and improving repositories, pipelines, tools and dashboards without a ticket
+- Migrating legacy Jenkins pipelines to GitHub Actions.
+- Abstracting Java libraries to a separate repository
+- Improving on my DevOps skills
+
+### Other Technology Exposure 🧑🏽‍💻
 | Front-End (inc. Framework)    | Back-End (incl. Framework) | Database    | Operating System  | Other(s)       |
 | ---                           | ---                        | ---         | ---               | ---            |
 | HTML5                         | Java                       | Oracle      | CentOS            | Elasticsearch  |
@@ -18,14 +49,8 @@ I'm Herman. A Computer Science alumnus from the Philippines. Experienced in web 
 - Automation
 - Landing pages
 
-### Fun Fact ⚡ 
-- Ex-Bboy, baller and gamer. Still play mobile games.
-- I blog the tech solutions I solved on my daily life.
-- Plays Basketball sometimes.
-- A Ronin
-
-### Business
-For business inquiries, reach out via email.
+## 📫 Connect
+- Check this Github profile for LinkedIn and other social accounts.
 <!---
 hmenorjr/hmenorjr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
